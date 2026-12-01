@@ -1,10 +1,10 @@
-## Hi there 👋
+
 
 <!--
 **CarseusLai/CarseusLai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
+## Hi there 👋
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 -->
 I'm a Principal Engineer and firmware team lead at [Harbor Technology Solutions](https://carseuslai.github.io/) in Taipei, where my team of four builds vibration, current and partial-discharge sensors. I have spent 8+ years taking audio and sensing products from architecture to mass production.
 
-Alongside that, I built a multi-model AI agent framework from zero (Claude, Codex and Gemini behind one intent router, with rules enforced by code hooks rather than prompts) and use it in day-to-day firmware work. At Harbor it runs a pilot in which AI fixes firmware bug tickets, and every fix must pass a diff gate, three Keil builds and a bench boot before an engineer reviews it.
+Alongside that, I built a multi-model AI agent framework from zero (Claude, Codex and Gemini behind one intent router, with rules enforced by code hooks rather than prompts) and use it in day-to-day firmware work. At Harbor it runs a pilot in which AI fixes firmware bug tickets behind mechanical gates, with an engineer's review as the final say.
 
-Most of my repositories are private because they hold company firmware or internal data. The work itself, with measurements, is written up in my [CV](https://carseuslai.github.io/). You can also find me on [LinkedIn](https://www.linkedin.com/in/carseuslai/).
+Most of my work is private. It is written up, with measurements, in my [CV](https://carseuslai.github.io/). You can also find me on [LinkedIn](https://www.linkedin.com/in/carseuslai/).
